@@ -93,7 +93,7 @@ export const testimonials = [
 // 1) اعمل حساب مجاني على formspree.io واعمل Form جديد بإيميلك
 // 2) انسخ الرابط (مثال: https://formspree.io/f/abcdwxyz) وحطه هنا
 export const assessment = {
-  formEndpoint: "", // ← حط رابط Formspree هنا
+  formEndpoint: "https://formspree.io/f/myejzozv", // ← حط رابط Formspree هنا
 };
 
 export const faqs = [

@@ -94,7 +94,6 @@ export const testimonials = [
 // 2) انسخ الرابط (مثال: https://formspree.io/f/abcdwxyz) وحطه هنا
 export const assessment = {
   formEndpoint: "https://formspree.io/f/myejzozv", // ← حط رابط Formspree هنا
-  formEndpoint: "", // ← حط رابط Formspree هنا
 };
 
 export const faqs = [

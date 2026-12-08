@@ -6,9 +6,9 @@ export default function About() {
   return (
     <section id="about" className="section">
       <div className="container about-grid">
-        <div className="about-photo" aria-hidden="true">
-          <div className="photo-placeholder">
-            <img src={heroImg} alt="" />
+        <div className="about-photo">
+          <div className="photo-frame">
+            <img src={heroImg} alt={trainer.name} />
           </div>
         </div>
         <div>

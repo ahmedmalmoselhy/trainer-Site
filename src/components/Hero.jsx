@@ -20,9 +20,9 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="hero-photo" aria-hidden="true">
-          <div className="photo-placeholder">
-          <img src={heroImg} alt="coachOmarPhoto" />
+        <div className="hero-photo">
+          <div className="photo-frame">
+            <img src={heroImg} alt={trainer.name} />
           </div>
         </div>
       </div>

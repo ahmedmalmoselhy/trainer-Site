@@ -21,6 +21,23 @@ button {
   outline-offset: 2px;
 }
 
+/* إطار الصور الشخصية: بيقص الصورة لنسبة 4:5 من غير شرايط فاضية */
+.photo-frame {
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  background: var(--card);
+}
+
+.photo-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
 /* ============ النافبار ============ */
 .nav-links a.active {
   color: var(--accent);

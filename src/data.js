@@ -1,10 +1,10 @@
 // كل المحتوى هنا — عدّل الأرقام والنصوص من ملف واحد بس.
-import img1 from "../src/img/testimonialsImg/img1.jpeg"
-import img2 from "../src/img/testimonialsImg/img2.jpeg"
-import img3 from "../src/img/testimonialsImg/img3.jpeg"
-import img4 from "../src/img/testimonialsImg/img4.jpeg"
-import img5 from "../src/img/testimonialsImg/img5.jpeg"
-import img6 from "../src/img/testimonialsImg/img6.jpeg"
+import img1 from "./img/testimonialsImg/img1.jpeg"
+import img2 from "./img/testimonialsImg/img2.jpeg"
+import img3 from "./img/testimonialsImg/img3.jpeg"
+import img4 from "./img/testimonialsImg/img4.jpeg"
+import img5 from "./img/testimonialsImg/img5.jpeg"
+import img6 from "./img/testimonialsImg/img6.jpeg"
 
 export const trainer = {
   name: "كابتن عمر",
@@ -93,7 +93,7 @@ export const testimonials = [
 // 1) اعمل حساب مجاني على formspree.io واعمل Form جديد بإيميلك
 // 2) انسخ الرابط (مثال: https://formspree.io/f/abcdwxyz) وحطه هنا
 export const assessment = {
-  formEndpoint: "", // ← حط رابط Formspree هنا
+  formEndpoint: "https://formspree.io/f/myejzozv", // ← حط رابط Formspree هنا
 };
 
 export const faqs = [
